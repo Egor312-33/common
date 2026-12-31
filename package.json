@@ -1,6 +1,6 @@
 {
   "name": "@trash-streamers/common",
-  "version": "1.2.64",
+  "version": "1.2.65",
   "description": "Core shared component for Trash-streamers microservice ecosystem",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -36,6 +36,6 @@
     "@nestjs/common": "^11.1.12",
     "@nestjs/config": "^4.0.2",
     "@nestjs/microservices": "^12.2.0",
-    "@trash-streamers/contracts": "^2.0.2"
+    "@trash-streamers/contracts": "^2.0.3"
   }
 }
